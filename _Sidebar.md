@@ -1,6 +1,6 @@
 * [Home](https://github.com/brutusin/rpc/wiki)
 * Architecture
-* [Getting started](https://github.com/brutusin/rpc/wiki/Getting-started)
+* [Getting started](Getting-started)
   * [Maven](https://github.com/brutusin/rpc/wiki/Getting-started#maven-dependency-)
   * [Hello world](https://github.com/brutusin/rpc/wiki/Getting-started#hello-world-application)
 * [Services](https://github.com/brutusin/rpc/wiki/Services)
