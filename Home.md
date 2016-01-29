@@ -40,7 +40,7 @@ wsk.exec({
 });
 ```
 ## Built for Maintainability
-One of `org.brutusin:rpc` main goals is maintainability. 
+One of its main goals is maintainability. 
 - Builtin services. Descriptive API
 - Builtin functional testing and repository module.
 - Built over Spring IoC
