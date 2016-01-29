@@ -3,19 +3,19 @@
 * [Getting started](Getting-started)
   * [Maven](Getting-started#maven-dependency-)
   * [Hello world](Getting-started#hello-world-application)
-* [Services](https://github.com/brutusin/rpc/wiki/Services)
-  * [Actions](https://github.com/brutusin/rpc/wiki/Services#actions)
-    * [Base classes](https://github.com/brutusin/rpc/wiki/Services#base-classes)
-    * [Life cycle](https://github.com/brutusin/rpc/wiki/Services#life-cycle)
-    * [Threading](https://github.com/brutusin/rpc/wiki/Services#threading-issues)
-    * [Testing](https://github.com/brutusin/rpc/wiki/Services#testing)
-    * [Dynamic schemas](https://github.com/brutusin/rpc/wiki/Services#dynamic-input-schemas)
-  * [Registration](https://github.com/brutusin/rpc/wiki/Services#service-registration)
-  * [Error codes](https://github.com/brutusin/rpc/wiki/Services#error-codes)
+* [Services](Services)
+  * [Actions](Services#actions)
+    * [Base classes](Services#base-classes)
+    * [Life cycle](Services#life-cycle)
+    * [Threading](Services#threading-issues)
+    * [Testing](Services#testing)
+    * [Dynamic schemas](Services#dynamic-input-schemas)
+  * [Registration](Services#service-registration)
+  * [Error codes](Services#error-codes)
   * HTTP notes
 * Messaging topics
-* [Spring](https://github.com/brutusin/rpc/wiki/Spring)
-  * [Component registration](https://github.com/brutusin/rpc/wiki/Spring#component-registration)
+* [Spring](Spring)
+  * [Component registration](Spring#component-registration)
 * Documenting
   * Components
   * Messages
@@ -23,7 +23,7 @@
   * Services
   * Functional testing module
   * Embedded server runtime
-* [Configuration](https://github.com/brutusin/rpc/wiki/Configuration)
+* [Configuration](Configuration)
 * Deployment
 * Javascript API
-* [Examples](https://github.com/brutusin/rpc/wiki/Examples)
+* [Examples](Examples)
