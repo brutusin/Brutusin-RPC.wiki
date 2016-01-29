@@ -53,7 +53,8 @@ The framework also, transparently takes advantage of other HTTP features, like r
 
 ## Oriented to ["The twelve-factor app"](http://12factor.net) methodology
 - Applications can be deployed in any JEE web container (Servlet 3.0, Websocket 1.1) or run as standalone applications with the embedded Tomcat 8 runtimes. 
-- All configuration is done via environment variables
+- All configuration is done via environment variables.
+- In standalone mode, logs are written to the standard streams.
 
 ## Why JSON-RPC and not REST?
 REST is often compared with RPC, but the truth is they are not comparable entities. REST is very concrete (an architectural style bound to the HTTP protocol) whereas RPC is a generic abstract protocol whose only contract is to perform remote method invocations. 
