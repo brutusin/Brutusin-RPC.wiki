@@ -23,7 +23,8 @@ public static void main(String[] args) throws Exception {
 ```
 ... test it (functional test module provided):
 
-![Service testing client](https://raw.githubusercontent.com/brutusin/rpc/master/doc/img/service-test.png)
+
+![Service testing client](img/hello-action-doc-test.png)
 
 ... then integrate it into the application ([Spring IoC](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html)):
 ```xml
