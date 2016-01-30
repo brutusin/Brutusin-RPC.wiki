@@ -49,7 +49,7 @@ One of its main goals is maintainability.
 ## HTTP aware
 It makes the developer aware of several HTTP considerations that are often neglected, like caching, safety and idempotence, with important consequences in performance and reliability.
 
-The framework also, transparently takes advantage of other HTTP features, like response status codes, cache validation and multipart requests processing.
+The framework also, transparently handles and takes advantage of other HTTP features, like response status codes, cache validation and multipart requests processing.
 
 ## Oriented to ["The twelve-factor app"](http://12factor.net) methodology
 - Applications can be deployed in any JEE web container (Servlet 3.0, Websocket 1.1) or run as standalone applications with the embedded Tomcat 8 runtimes. 
