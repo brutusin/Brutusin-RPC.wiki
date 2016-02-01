@@ -3,6 +3,7 @@
 * [Getting started](Getting-started)
   * [Maven](Getting-started#maven-dependency-)
   * [Hello world](Getting-started#hello-world-application)
+  * Project templates
 * [Services](Services)
   * [Actions](Services#actions)
     * [Base classes](Services#base-classes)
