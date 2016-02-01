@@ -61,12 +61,13 @@ public class Person {
         this.age = age;
     }
 }
+```
 
 Now create the output class `test.Greeting ` in the following location:
 ```
 src/main/java/test/Greeting .java
 ```
-```
+
 Output class:
 ```java
 package test;
