@@ -69,7 +69,7 @@ public class Person {
 
 Now create the output class `test.Greeting ` in the following location:
 ```
-src/main/java/test/Greeting .java
+src/main/java/test/Greeting.java
 ```
 
 Output class:
@@ -94,7 +94,7 @@ Actions define the behavior of the service, in this case, you are going to creat
 
 Create the action class `test.HelloWorldAction ` in the following location:
 ```
-./src/main/java/test/HelloWorldAction .java
+./src/main/java/test/HelloWorldAction.java
 ```
 ```java
 package test;
