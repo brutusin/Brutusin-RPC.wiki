@@ -38,5 +38,29 @@ being:
 
 ##Testing
 
+As services, Topics can be tested directly from a simple `main()` execution, opening the functional testing module with the topic detail and a auto generated publisher service.
 
+``` java
+public static void main(String[] args) {
+	Server.test(new TopicTest());
+}
+```
+
+##Example
+
+``` java
+public class TopicTest extends Topic<Void, String>{
+
+    @Override
+    public Set<WritableSession> getSubscribers(Void f) {
+        return getSubscribers();
+    }
+    
+    public static void main(String[] args) {
+        Server.test(new TopicTest());
+    }
+}
+```
+
+[[img/topic-test.png]]
  
