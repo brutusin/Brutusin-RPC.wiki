@@ -152,11 +152,11 @@ mvn exec:exec -Dexec.executable=java -Dexec.args="-classpath %classpath test.Hel
 
 Now you can execute the service twice:
 
-[[img/hello-getting-started.png]]
+[[img/getting-started/action.png]]
 
 and check that browser is effectively caching the resource. 
 
-[[img/hello-getting-started-cache.png]]
+[[img/getting-started/cache.png]]
 
 ### Registration
 
@@ -192,7 +192,7 @@ mvn exec:exec -Dexec.executable=java -Dexec.args="-classpath %classpath org.brut
 
 You will see now the service repository in your browser:
 
-![Hello cache repo](https://raw.githubusercontent.com/brutusin/rpc/master/doc/img/complex-hello-repo.png) 
+[[img/getting-started/repo.png]]
 
 with the newly created service with id `http.hello`.
 
