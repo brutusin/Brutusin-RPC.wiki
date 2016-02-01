@@ -1,5 +1,4 @@
 * [Home](Home)
-* Architecture
 * [Getting started](Getting-started)
 * [Services](Services)
   * [Actions](Services#actions)
@@ -10,7 +9,6 @@
     * [Dynamic schemas](Services#dynamic-input-schemas)
   * [Registration](Services#service-registration)
   * [Error codes](Services#error-codes)
-  * HTTP notes
 * [Messaging topics](Messaging-topics)
   * [Server code](Messaging-topics#server-code)
     * [Implementation](Messaging-topics#topic-implementation)
@@ -31,4 +29,7 @@
 * [Configuration](Configuration)
 * Deployment
 * Javascript API
+* Developer notes
+  * Architecture
+  * HTTP notes
 * [Examples](Examples)
