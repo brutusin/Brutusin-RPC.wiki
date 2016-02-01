@@ -152,7 +152,7 @@ mvn exec:exec -Dexec.executable=java -Dexec.args="-classpath %classpath test.Hel
 
 Now you can execute the service twice:
 
-![Hello test](https://raw.githubusercontent.com/brutusin/rpc/master/doc/img/complex-hello-test.png) 
+[[hello-getting-started.png]]
 
 and check that browser is effectively caching the resource. 
 
