@@ -1,4 +1,4 @@
-**`org.brutusin:rpc`** is an open-source Java EE microframework for developing server-side components (services and messaging topics) for single-page-applications ([SPA](https://en.wikipedia.org/wiki/Single-page_application)) with minimal effort. 
+**Brutusin-RPC** is an open-source Java EE microframework for developing server-side components (services and messaging topics) for single-page-applications ([SPA](https://en.wikipedia.org/wiki/Single-page_application)) with minimal effort. 
 
 ## Components
 - JSON-RPC services (over HTTP or websockets)
@@ -23,7 +23,8 @@ public static void main(String[] args) throws Exception {
 ```
 ... test it (functional test module provided):
 
-![Service testing client](https://raw.githubusercontent.com/brutusin/rpc/master/doc/img/service-test.png)
+
+[[img/hello-action-doc-test.png]]
 
 ... then integrate it into the application ([Spring IoC](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html)):
 ```xml
@@ -39,7 +40,7 @@ wsk.exec({
 });
 ```
 ## Built for Maintainability
-One of `org.brutusin:rpc` main goals is maintainability. 
+One of its main goals is maintainability. 
 - Builtin services. Descriptive API
 - Builtin functional testing and repository module.
 - Built over Spring IoC
@@ -48,11 +49,12 @@ One of `org.brutusin:rpc` main goals is maintainability.
 ## HTTP aware
 It makes the developer aware of several HTTP considerations that are often neglected, like caching, safety and idempotence, with important consequences in performance and reliability.
 
-The framework also, transparently takes advantage of other HTTP features, like response status codes, cache validation and multipart requests processing.
+The framework also, transparently handles and takes advantage of other HTTP features, like response status codes, cache validation and multipart requests processing.
 
 ## Oriented to ["The twelve-factor app"](http://12factor.net) methodology
 - Applications can be deployed in any JEE web container (Servlet 3.0, Websocket 1.1) or run as standalone applications with the embedded Tomcat 8 runtimes. 
-- All configuration is done via environment variables
+- All configuration is done via environment variables.
+- In standalone mode, logs are written to the standard streams.
 
 ## Why JSON-RPC and not REST?
 REST is often compared with RPC, but the truth is they are not comparable entities. REST is very concrete (an architectural style bound to the HTTP protocol) whereas RPC is a generic abstract protocol whose only contract is to perform remote method invocations. 
