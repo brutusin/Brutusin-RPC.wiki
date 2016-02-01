@@ -14,15 +14,15 @@ These are the principal methods to consider when implementing a topic:
 - `public final Set<WritableSession> getSubscribers()` Returns the whole collection of active topic subscribers.
 - `protected void onSubscribe/onUnsubscribe(WritableSession session)` These two methods are auxiliary methods that subclasses can implement to be keep track by themselves of the actual subscribers of the topic, and create data structures better suited for a efficient topic filtering than iterating over the whole collection of subscribers.
 
+###Topic registration
+
+Topics are registered the same way as services: using Spring.  See [Component Registration wiki](https://github.com/brutusin/Brutusin-RPC/wiki/Spring#component-registration) for more details.
+
 ###Publishing from actions
 
 Actions publish messages to topics using the method
 
 - `public final void fire(F filter, M message)`
-
-###Topic registration
-
-Topics are registered the same way as services: using Spring.  See [Component Registration wiki](https://github.com/brutusin/Brutusin-RPC/wiki/Spring#component-registration) for more details.
 
 ##Client subscription
 
