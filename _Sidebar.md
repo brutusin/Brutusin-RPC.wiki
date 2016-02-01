@@ -1,8 +1,6 @@
 * [Home](Home)
 * Architecture
 * [Getting started](Getting-started)
-  * [Maven archetypes](Getting-started#maven-archetypes)
-  * [Hello world](Getting-started#hello-world-application)
 * [Services](Services)
   * [Actions](Services#actions)
     * [Base classes](Services#base-classes)
