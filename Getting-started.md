@@ -1,4 +1,4 @@
-##Creating project
+##Creating the project
 The first step is to create the project structure by using the [`rpc-tomcat-jar`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-archetypes/rpc-tomcat-jar) maven archetype.
 
 In a empty folder of your choice, run the following maven command:
