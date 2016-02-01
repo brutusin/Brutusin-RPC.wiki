@@ -3,7 +3,7 @@ This guide walks you through the process of creating a "hello world" JSON-RPC sa
 ## Creating the project
 The first step is to create the project structure by using the [`rpc-tomcat-jar`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-archetypes/rpc-tomcat-jar) maven archetype.
 
-In a of your choice, run the following maven command:
+In a directory of your choice, run the following maven command:
 ```properties
 mvn archetype:generate -B -DarchetypeGroupId=org.brutusin -DarchetypeArtifactId=rpc-tomcat-jar -DarchetypeVersion=${version} -DgroupId=test -DartifactId=brutusin-rpc-demo -Dversion=1.0.0-SNAPSHOT
 ```
