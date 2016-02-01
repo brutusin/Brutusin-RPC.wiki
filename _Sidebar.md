@@ -22,8 +22,6 @@
   * [Client subscription](Messaging-topics#client-subscription)
   * [Testing](Messaging-topics#testing)
   * [Example](Messaging-topics#example)
-
-  * [Server code](Messaging-topics#server-code)
 * [Spring](Spring)
   * [Component registration](Spring#component-registration)
 * Documenting
