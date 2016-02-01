@@ -1,5 +1,9 @@
 This guide walks you through the process of creating a "hello world" JSON-RPC safe (over HTTP) service, whose responses can be cached for 1 hour in the browser cache.
 
+>Requisites:
+* JDK 1.8 or later
+* Maven 3.0+
+
 ## Creating the project
 The first step is to create the project structure by using the [`rpc-tomcat-jar`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-archetypes/rpc-tomcat-jar) maven archetype.
 
