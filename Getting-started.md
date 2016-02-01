@@ -137,6 +137,24 @@ public class HelloWorldAction extends SafeAction<Person[], Greeting[]> {
     }
 }
 ```
+## Action registration
+Register the action in 
+```
+./src/main/resources/brutusin-rpc.xml
+```
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans 
+	   					   http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+ <bean id="hello" class="test.HelloWorldAction"/>
+ 
+</beans>
+```
+
 ## Project build
 Build the project running the following maven command:
 ```sh
