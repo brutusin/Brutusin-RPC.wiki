@@ -1,0 +1,20 @@
+﻿
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+# On branch master
+# Your branch is up-to-date with 'origin/master'.
+#
+# Changes to be committed:
+#	new file:   Built-in-components.md
+#	new file:   Configuration.md
+#	new file:   Examples.md
+#	new file:   Getting-started.md
+#	modified:   Home.md
+#	new file:   Javascript-API.md
+#	new file:   Messaging-topics.md
+#	new file:   Services.md
+#	new file:   Spring.md
+#	new file:   Websocket-services.md
+#	new file:   _Sidebar.md
+#
+
