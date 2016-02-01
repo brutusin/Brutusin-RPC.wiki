@@ -1,20 +1,38 @@
-##Creating the project
+This guide walks you through the process of creating a "hello world" JSON-RPC safe (over HTTP) service, whose responses can be cached for 1 hour in the browser cache.
+
+## Creating the project
 The first step is to create the project structure by using the [`rpc-tomcat-jar`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-archetypes/rpc-tomcat-jar) maven archetype.
 
-In a empty folder of your choice, run the following maven command:
+In a of your choice, run the following maven command:
 ```properties
-mvn archetype:generate -B -DarchetypeGroupId=org.brutusin -DarchetypeArtifactId=rpc-tomcat-jar -DarchetypeVersion=${version} -DgroupId=test -DartifactId=brutusin-rpc -Dversion=1.0.0-SNAPSHOT
+mvn archetype:generate -B -DarchetypeGroupId=org.brutusin -DarchetypeArtifactId=rpc-tomcat-jar -DarchetypeVersion=${version} -DgroupId=test -DartifactId=brutusin-rpc-demo -Dversion=1.0.0-SNAPSHOT
 ```
 By substituting:
-`${version}` with the latest version of the archetype ([![Maven Central Latest Version](https://maven-badges.herokuapp.com/maven-central/org.brutusin/rpc-tomcat-jar/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.brutusin/rpc-tomcat-jar/))
+`${version}` with the latest version of the archetype [![Maven Central Latest Version](https://maven-badges.herokuapp.com/maven-central/org.brutusin/rpc-tomcat-jar/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.brutusin/rpc-tomcat-jar/)
 
-## Hello world application
-Once created the project, we are going to create an JSON-RPC over HTTP, safe service, whose responses can be cached for 1 hour in the browser cache.
+and the following project structure will be created:
+```
+.
+|-- brutusin-rpc-demo
+|   |-- src/main
+|   |   |-- java/test
+|   |   |-- resources
+|   |   |   |-- brutusin-rpc.xml
+|   |-- pom.xml
+```
+then set the created project folder as working directory:
+```sh
+cd brutusin-rpc-demo
+```
 
-### Input and output message classes
+## Input and output message classes
+Create the input class `test.Person` in the following location:
+```
+src/main/java/test/Person.java
+```
 Input class:
 ```java
-package org.brutusin.demo.complex;
+package test;
 
 import org.brutusin.json.annotations.JsonProperty;
 
@@ -39,10 +57,15 @@ public class Person {
         this.age = age;
     }
 }
+
+Now create the output class `test.Greeting ` in the following location:
+```
+src/main/java/test/Greeting .java
+```
 ```
 Output class:
 ```java
-package org.brutusin.demo.complex;
+package test;
 
 public class Greeting {
 
@@ -57,10 +80,15 @@ public class Greeting {
     }
 }
 ```
-### Action implementation
-Actions define the behavior of the service, in this case, you are going to create a service that greets many people at the same time, that is, it receives an array of people: `Person[]`, and returns an array of greetings: `Greeting[]`. Additionally, since we are interested in a HTTP safe service, the respective framework base action is extended:
+## Action implementation
+Actions define the behavior of the service, in this case, you are going to create a service that greets many people at the same time, that is, it receives an array of people: `Person[]`, and returns an array of greetings: `Greeting[]`. Additionally, since we are interested in a HTTP safe service, the respective framework base action has to be extended.
+
+Create the action class `test.HelloWorldAction ` in the following location:
+```
+./src/main/java/test/HelloWorldAction .java
+```
 ```java
-package org.brutusin.demo.complex;
+package test;
 
 import org.brutusin.rpc.Server;
 import org.brutusin.rpc.http.Cacheable;
