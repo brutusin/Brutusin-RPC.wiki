@@ -137,7 +137,13 @@ public class HelloWorldAction extends SafeAction<Person[], Greeting[]> {
     }
 }
 ```
-### Quick test
+## Project build
+Build the project running the following maven command:
+```sh
+mvn clean package
+```
+
+## Quick test
 Run the previous executable class, and then, the default browser will open the functional testing module pointing at the newly created service. 
 
 Now you can execute the service twice:
