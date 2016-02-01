@@ -156,7 +156,7 @@ Now you can execute the service twice:
 
 and check that browser is effectively caching the resource. 
 
-![Hello cache](https://raw.githubusercontent.com/brutusin/rpc/master/doc/img/complex-hello-cache.png) 
+[[img/hello-getting-started-cache.png]]
 
 ### Registration
 
