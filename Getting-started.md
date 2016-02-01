@@ -187,7 +187,7 @@ Finally, after building the project you can run the complete application in diff
 - Via maven
 
 ```sh
-mvn exec:exec -Dexec.executable=java -Dexec.args="-classpath %classpath org.brutusin.rpcMain"
+mvn exec:exec -Dexec.executable=java -Dexec.args="-classpath %classpath org.brutusin.rpc.Main"
 ```
 
 You will see now the service repository in your browser:
