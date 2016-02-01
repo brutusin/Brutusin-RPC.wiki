@@ -3,6 +3,7 @@
 * [Getting started](Getting-started)
   * [Maven](Getting-started#maven-dependency-)
   * [Hello world](Getting-started#hello-world-application)
+  * Project templates
 * [Services](Services)
   * [Actions](Services#actions)
     * [Base classes](Services#base-classes)
@@ -14,6 +15,13 @@
   * [Error codes](Services#error-codes)
   * HTTP notes
 * [Messaging topics](Messaging-topics)
+  * [Server code](Messaging-topics#server-code)
+    * [Implementation](Messaging-topics#topic-implementation)
+    * [Registration](Messaging-topics#topic-registration)
+    * [Publishing](Messaging-topics#Publishing-from-actions)
+  * [Client subscription](Messaging-topics#client-subscription)
+  * [Testing](Messaging-topics#testing)
+  * [Example](Messaging-topics#example)
 * [Spring](Spring)
   * [Component registration](Spring#component-registration)
 * Documenting
