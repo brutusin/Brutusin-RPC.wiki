@@ -13,7 +13,7 @@
   * [Registration](Services#service-registration)
   * [Error codes](Services#error-codes)
   * HTTP notes
-* Messaging topics
+* [Messaging topics](Messaging-topics)
 * [Spring](Spring)
   * [Component registration](Spring#component-registration)
 * Documenting
