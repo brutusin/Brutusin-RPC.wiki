@@ -1,15 +1,10 @@
-##Maven dependency [![Maven Central Latest Version](https://maven-badges.herokuapp.com/maven-central/org.brutusin/rpc/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.brutusin/rpc/)
+##Maven archetypes
 
-This library is accessible through the Maven Central Repository. Create a new maven project (`jar` or `war` packaging) and add the following dependency to your pom.xml:
-```xml
-<dependency>
-    <groupId>org.brutusin</groupId>
-    <artifactId>rpc</artifactId>
-    <version>x.y.z</version>
-</dependency>
-```
->Click [here](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.brutusin%22%20a%3A%22rpc%22) to see the latest available version released to the Maven Central Repository.
->If you are not using maven and need help you can ask [here](https://github.com/brutusin/rpc/issues).
+This framework is accessible through the Maven Central Repository, and offers several [Maven archetypes](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-archetypes) for creating new project project structures with minimal effort.
+
+In this example we are going to create a jar module, defining a service, and using embedded Tomcat runtimes that will allow to directly test and execute the application.
+
+The first step is then to create the project structure in a folder of your choice by following the instructions given in the  [`rpc-tomcat-jar`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-archetypes/rpc-tomcat-jar) archetype.
 
 ## Hello world application
 In this quick example you are going to create an JSON-RPC over HTTP, safe service, whose responses can be cached for 1 hour in the browser cache.
