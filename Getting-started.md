@@ -1,5 +1,7 @@
 This guide walks you through the process of creating a "hello world" JSON-RPC safe (over HTTP) service, whose responses can be cached for 1 hour in the browser cache.
 
+In particular you are going to create a service that greets many people at the same time, that is, it receives an array of people: `Person[]`, and returns an array of greetings: `Greeting[]`. 
+
 >Requisites:
 * JDK 1.8 or later
 * Maven 3.0+
@@ -90,7 +92,7 @@ public class Greeting {
 }
 ```
 ## Action implementation
-Actions define the behavior of the service, in this case, you are going to create a service that greets many people at the same time, that is, it receives an array of people: `Person[]`, and returns an array of greetings: `Greeting[]`. Additionally, since we are interested in a HTTP safe service, the respective framework base action has to be extended.
+Actions define the behavior of the service, since we are interested in a HTTP safe service, the respective framework base action (`SafeAction`) has to be extended.
 
 Create the action class `test.HelloWorldAction ` in the following location:
 ```
