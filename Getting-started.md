@@ -151,7 +151,7 @@ mvn clean package
 Run the previous executable class, and then, the default browser will open the functional testing module pointing at the newly created service. 
 
 ```properties
-mvn exec:exec -Dexec.executable=java -Dexec.args="-classpath %classpath test.HelloWorldAction"
+mvn exec:java -Dexec.mainClass=test.HelloWorldAction
 ```
 
 Now you can execute the service twice:
@@ -193,7 +193,7 @@ Finally, after building the project you can run the complete application in diff
 - Via maven
 
 ```sh
-mvn exec:exec -Dexec.executable=java -Dexec.args="-classpath %classpath org.brutusin.rpc.Main"
+mvn exec:java -Dexec.mainClass=org.brutusin.rpc.Main
 ```
 
 You will see now the service repository in your browser:
