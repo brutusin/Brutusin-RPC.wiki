@@ -35,8 +35,8 @@ public static void main(String[] args) throws Exception {
 ```javascript
 wsk.exec({
     service: "wsk.hello",
-    load: function (response) {alert(response.result);}, 
-    input: "World!"
+    input: "World!",
+    load: function (response) {alert(response.result);}
 });
 ```
 ## Built for Maintainability
