@@ -199,7 +199,7 @@ Now, the browser will be open rendering the page at `src/main/webapp/index.jsp`:
 
 Typically you would edit this page to create the client-side part (using the [Javascript API](Javascript-API)) of your single page application.
 
-Notice that a service repository is accessible at http://localhost:8080/rpc/repo
+Notice that a service repository is accessible at [http://localhost:8080/rpc/repo](http://localhost:8080/rpc/repo):
 
 [[img/getting-started/repo.png]]
 
