@@ -176,8 +176,6 @@ Register the service in the file `src/main/resources/brutusin-rpc.xml` ([Spring]
      <bean id="http.hello" class="test.HelloWorldAction"/>
 </beans>
 ```
-## SPA
-Now let's code a very simple Single Page Application that makes use of the service
 
 ## Application running
 Finally, after building the project you can run the complete application in different ways:
@@ -185,10 +183,9 @@ Finally, after building the project you can run the complete application in diff
 
 ```
 .
-|-- brutusin-rpc-demo
-|   |-- target/bin
-|   |   |--exec
-|   |   |--exec.bat
+|-- target/bin
+|   |--exec
+|   |--exec.bat
 ```
 - Via maven
 
@@ -196,14 +193,15 @@ Finally, after building the project you can run the complete application in diff
 mvn exec:java -Dexec.mainClass=org.brutusin.rpc.Main
 ```
 
-You will see now the service repository in your browser:
+Now, the browser will be open rendering the page at `src/main/webapp/index.jsp`
+[[img/getting-started/index.jsp.png]].
+
+Tipically you would edit this page to create the client-side part (using the [Javascript API]([Javascript-API])) of your single page application.
+
+Notice that a service repository is accessible at http://localhost:8080/rpc/repo
 
 [[img/getting-started/repo.png]]
 
-with the newly created service with id `http.hello`.
-
-> The rest of available services are the builtin services provided by the framework.
+where you can see the newly created service with id `http.hello`, and the rest of builtin services provided by the framework.
 
 **Congratulations!!** you have just created and application with one HTTP service. 
-
-# What's next?
