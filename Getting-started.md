@@ -197,7 +197,7 @@ Now, the browser will be open rendering the page at `src/main/webapp/index.jsp`:
 
 [[img/getting-started/index.jsp.png]].
 
-Typically you would edit this page to create the client-side part (using the [Javascript API]([Javascript-API])) of your single page application.
+Typically you would edit this page to create the client-side part (using the [Javascript API](Javascript-API)) of your single page application.
 
 Notice that a service repository is accessible at http://localhost:8080/rpc/repo
 
