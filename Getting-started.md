@@ -164,6 +164,8 @@ and check that browser is effectively caching the resource.
 
 [[img/getting-started/cache.png]]
 
+Stop the test server instance by pressing `Ctrl+C` in the console.
+
 ### Registration
 
 Register the service in the file `src/main/resources/brutusin-rpc.xml` ([Spring](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html) syntax):
