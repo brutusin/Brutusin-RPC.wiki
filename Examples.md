@@ -1,1 +1,1 @@
-A complete application can be found at https://github.com/brutusin/rpc-demo
+Complete demo applications can be found at https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-demos
