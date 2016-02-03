@@ -62,3 +62,6 @@ REST is often compared with RPC, but the truth is they are not comparable entiti
 This framework uses [JSON-RPC](http://www.jsonrpc.org/specification) over two different transports: HTTP and websockets. The first of them fully exploits the HTTP specific semantics for caching, safety, idempotence, cache validation, and the second is targeted at scenarios demanding high frequency calls.
 
 On the other hand, and the big win over other REST solutions is that, making (transparent) use of [JSON Schema](http://json-schema.org/latest/json-schema-core.html), the framework provides builtin services that describe other's input and output messages, letting an arbitrary complexity in the message structure without compromising usability and allowing client automatization.
+
+## Live demo
+http://demo.rpc.brutusin.org
