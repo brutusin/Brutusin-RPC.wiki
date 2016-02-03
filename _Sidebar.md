@@ -28,7 +28,7 @@
   * Embedded server runtime
 * [Configuration](Configuration)
 * Deployment
-* Javascript API
+* [Javascript API](Javascript-API)
 * Developer notes
   * Architecture
   * HTTP notes
