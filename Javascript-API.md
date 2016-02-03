@@ -37,7 +37,7 @@ Executes a Websocket service.
 
 `execParam` has the same properties as `ajaxParam` except `progress` and `files`.
 
-### `wskt.subscribe(topic, callback)
+### `wskt.subscribe(topic, callback)`
 
 Subscribes current session to the specified topic.
 
@@ -46,6 +46,6 @@ Subscribes current session to the specified topic.
 |`topic`     |`string`               |Id of the topic to subscribe  |
 |`callback`  |`function(message)`    |Callback function to be executed on arrival of messages. Message structure depends on the topic|
 
-### `wskt.unsubscribe(topic)
+### `wskt.unsubscribe(topic)`
 
 Unsubscribes current session from the specified topic.
