@@ -26,10 +26,12 @@ Executes a HTTP service via asynchronous AJAX.
 |`ajaxParam.load`     |`function(rpcResponse)`|Response callback|
 |`ajaxParam.progress` | `function(evt)`       |Progress callback, being ´evt´ of type [`ProgressEvent`](https://developer.mozilla.org/en-US/docs/Web/API/ProgressEvent)|
 
+
 ### `http.submit(submitParam)`
 Executes a HTTP service via HTML form submission. 
 
 Performs synchronous form submission, that probably (unless response has an attachment disposition) leads to a document reload. `submitParam` has the same properties as `ajaxParam` except `load` and `progress`.
+
 
 ## Websocket API
 ### `wskt.exec(execParam)`
@@ -37,8 +39,8 @@ Executes a Websocket service.
 
 `execParam` has the same properties as `ajaxParam` except `progress` and `files`.
 
-### `wskt.subscribe(topic, callback)`
 
+### `wskt.subscribe(topic, callback)`
 Subscribes current session to the specified topic.
 
 |Property    |Type                   |Description                   |
@@ -46,6 +48,6 @@ Subscribes current session to the specified topic.
 |`topic`     |`string`               |Id of the topic to subscribe  |
 |`callback`  |`function(message)`    |Callback function to be executed on arrival of messages. Message structure depends on the topic|
 
-### `wskt.unsubscribe(topic)`
 
+### `wskt.unsubscribe(topic)`
 Unsubscribes current session from the specified topic.
