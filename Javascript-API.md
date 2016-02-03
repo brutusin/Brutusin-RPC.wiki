@@ -29,13 +29,13 @@ Executes a HTTP service via asynchronous AJAX.
 ### `http.submit(submitParam)`
 Executes a HTTP service via HTML form submission. 
 
-Performs synchronous form submission, that probably (unless response has an attachment disposition) leads to a document reload. `submitParam` has the same properties as `ajaxParam` except callbacks `load` and `progress`.
+Performs synchronous form submission, that probably (unless response has an attachment disposition) leads to a document reload. `submitParam` has the same properties as `ajaxParam` except `load` and `progress`.
 
 ## Websocket API
 ### `wskt.exec(execParam)`
 Executes a Websocket service.
 
-`execParam` has the same properties as `ajaxParam` except callbacks `progress` and ´files´.
+`execParam` has the same properties as `ajaxParam` except `progress` and `files`.
 
 ### `wskt.subscribe(topic, callback)
 
