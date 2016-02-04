@@ -1,7 +1,9 @@
 The framework provides a series of builtin (available by default) components:
 
 ## Services
-Those services with id starting with `rpc.*`. Additional information can be found at http://demo.rpc.brutusin.org/rpc/repo
+Those services with id starting with `rpc.*`. 
+
+Additional information can be found at http://demo.rpc.brutusin.org/rpc/repo
 
 ## Functional testing module
 Hosted at https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-repo
