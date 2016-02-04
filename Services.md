@@ -6,16 +6,16 @@ The framework allows to create [JSON-RPC 2.0](http://www.jsonrpc.org/specificati
 
 ## Actions
 The following concepts are used throughout the rest of the documentation, and must be defined for a better understanding:
-* **Action**: An action is a class extending [`RpcAction`](https://github.com/brutusin/rpc/blob/master/src/main/java/org/brutusin/rpc/RpcAction.java). Sometimes it is used to refer to a concrete instance.
+* **Action**: An action is a class extending [`RpcAction`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/RpcAction.java). Sometimes it is used to refer to a concrete instance.
 * **Service**: A service is an exposed action instance (published by the framework), bound (also "mapped") to a unique identifier `id`; 
 
 ### Base classes
 Business is coded in custom classes extending the following framework base classes, and using [JSON serializable classes](https://github.com/brutusin/json) as actual type arguments for the input/output type parameters (`<I,O>`). 
 - HTTP:
-  - [`SafeAction<I,O>`](https://github.com/brutusin/rpc/blob/master/src/main/java/org/brutusin/rpc/http/SafeAction.java)
-  - [`UnsafeAction<I,O>`](https://github.com/brutusin/rpc/blob/master/src/main/java/org/brutusin/rpc/http/UnsafeAction.java)
+  - [`SafeAction<I,O>`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/SafeAction.java)
+  - [`UnsafeAction<I,O>`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/UnsafeAction.java)
 - Websocket: 
-  - [`WebsocketAction<I,O>`](https://github.com/brutusin/rpc/blob/master/src/main/java/org/brutusin/rpc/websocket/WebsocketAction.java)
+  - [`WebsocketAction<I,O>`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/websocket/WebsocketAction.java)
 
 ### Life-cycle
 Services handle all requests using a single action instance (see [thread-safety issues](#threading-issues)) whose life-cycle is as follows:
