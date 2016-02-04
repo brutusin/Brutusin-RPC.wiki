@@ -28,6 +28,9 @@
   * Embedded server runtime
 * [Configuration](Configuration)
 * Deployment
+  * External web container
+  * Embedded runtimes
+  * Generating an uber-jar
 * [Javascript API](Javascript-API)
 * Developer notes
   * Architecture
