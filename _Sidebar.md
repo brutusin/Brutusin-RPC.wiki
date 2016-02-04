@@ -19,9 +19,9 @@
   * [Example](Messaging-topics#example)
 * [Spring](Spring)
   * [Component registration](Spring#component-registration)
-* Documenting
-  * Components
-  * Messages
+* [Documenting](Documentation)
+  * [Components](Documentation#components)
+  * [Messages](Documentation#messages)
 * [Builtin components](Builtin-components)
   * [Services](Builtin-components#Services)
   * [Functional testing](Builtin-components#functional-testing-module)
