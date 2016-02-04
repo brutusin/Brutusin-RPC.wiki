@@ -3,7 +3,7 @@
 At startup a http-aware application context is created, loading the component definitions from the resource `brutusin-rpc.xml` (to be created by applications).
 > This resource is loaded via `getClassLoader().getResources("brutusin-rpc.xml")` so, a typical project creates it in the following path: `src/main/resources/brutusin-rpc.xml`
 
-This context is accessible to the developer via `RpcContext.getInstance().getApplicationContext()`.
+This context can be retrieved via `RpcContext.getInstance().getApplicationContext()`.
 
 ## Component registration
 Actions and topics must be registered in a `brutusin-rpc.xml` Spring file, with `singleton` (default) scope in the root namespace. 
