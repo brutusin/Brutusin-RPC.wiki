@@ -6,4 +6,4 @@ Actions and topics can be documented by different means:
 - By making the class implement the interface [`Descriptible`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/Descriptible.java)
 
 # Messages
-Input and ouput m
+Input and output messages can be documented using [`@JsonProperty`](https://github.com/brutusin/json#standard-schema-properties)
