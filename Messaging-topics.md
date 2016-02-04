@@ -1,4 +1,4 @@
-Besides services, Brutusin-RPC allows the developer to create *Topics*, a programming model based on the [Publish–subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern) that lets the applications define client-side functionality that can be triggered on the certain sever events.
+Besides services, Brutusin-RPC allows the developer to create *Topics*, a programming model based on the [Publish–subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern) that lets the applications define client-side functionality that can be triggered by certain sever events.
 
 In this framework, Topics are implemented over Websockets.
 
