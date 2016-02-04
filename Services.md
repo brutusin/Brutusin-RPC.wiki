@@ -40,7 +40,7 @@ but need to be [registered](#service-registration) in order to be deployed as se
 ## Dynamic input schemas
 Dynamic schemas are JSON schemas with a [`dependsOn`](https://github.com/brutusin/json/blob/master/schema.extension.md#additional-schema-properties) property.
 
-They represent subschemas that can change depending on the value of other parts of the data and allow the creation of interactive [dynamic forms](https://github.com/brutusin/json-forms#dynamic-schemas) depending on bussiness rules controlled by the server.
+They represent subschemas that can change depending on the value of other parts of the data and allow the creation of interactive [dynamic forms](https://github.com/brutusin/json-forms#dynamic-schemas) and wizards depending on business rules controlled by the server.
 
 This framework supports actions having dynamic input schemas, and provides built-in services ([`rpc.http.schema-provider`](http://demo.rpc.brutusin.org/rpc/repo/#http-services/rpc.http.schema-provider) and [`rpc.wskt.schema-provider`](http://demo.rpc.brutusin.org/rpc/repo/#wskt-services/rpc.wskt.schema-provider)) to resolves the actual schema (given an input data) of other services. 
 
