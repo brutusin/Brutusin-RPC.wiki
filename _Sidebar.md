@@ -25,7 +25,7 @@
 * [Builtin components](Builtin-components)
   * [Services](Builtin-components#Services)
   * [Functional testing](Builtin-components#functional-testing-module)
-  * [Embedded server runtime](Builtin-components)embedded-server-runtime
+  * [Embedded server runtime](Builtin-components#embedded-server-runtime)
 * [Configuration](Configuration)
 * Deployment
   * External web container
