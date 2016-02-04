@@ -22,10 +22,10 @@
 * Documenting
   * Components
   * Messages
-* Built-in features
-  * Services
-  * Functional testing module
-  * Embedded server runtime
+* [Builtin components](Builtin-components)
+  * [Services](Builtin-components#Services)
+  * [Functional testing](Builtin-components#Functional-testing-module)
+  * [Embedded server runtime](Builtin-components)Embedded-server-runtime
 * [Configuration](Configuration)
 * Deployment
   * External web container
