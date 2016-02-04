@@ -23,7 +23,7 @@
   * [Components](Documentation#components)
   * [Messages](Documentation#messages)
 * [Builtin components](Builtin-components)
-  * [Services](Builtin-components#Services)
+  * [Services](Builtin-components#services)
   * [Functional testing](Builtin-components#functional-testing-module)
   * [Embedded server runtime](Builtin-components#embedded-server-runtime)
 * [Configuration](Configuration)
