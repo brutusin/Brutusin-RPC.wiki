@@ -1,4 +1,4 @@
-Components and messages can be documented using [Markdown](https://daringfireball.net/projects/markdown/).
+Components and messages can be documented using [Markdown](https://daringfireball.net/projects/markdown/). These descriptions make components more maintainable and usable, being accessible through the descriptive builtin services and visible in the functional testing module.
 
 # Components
 Actions and topics can be documented by different means:
