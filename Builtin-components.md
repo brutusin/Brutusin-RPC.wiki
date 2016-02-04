@@ -10,7 +10,8 @@ Hosted at https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-repo
 
 This module gives the developer useful information about the services deployed that enhances project maintainability.
 
-## Embedded Tomcat 8 runtimes
+## Embedded server runtime
+Different service provider runtimes can be plugged-in to the framework. 
 
-Hosted at https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-tomcat
+The reference implementation is based on Tomcat 8 and can be found at https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-tomcat
 
