@@ -4,9 +4,9 @@ The framework provides a series of builtin HTTP and Websocket descriptive servic
 Additional information can be found at http://demo.rpc.brutusin.org/rpc/repo
 
 ## Functional testing module
-[`org.brutusin:rpc-repo`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-repo) gives the developer useful information about the services deployed that enhances project maintainability.
+[`org.brutusin:rpc-repo`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-repo) gives the developer useful information about the services deployed, and facilitates human testing, resulting in better project maintainability and eager problem detection.
 
 ## Embedded server runtime
-Different service provider runtimes can be plugged-in to the framework. 
+The framework defines a SPI for pluggable embedded server runtimes.  
 
-[`org.brutusin:rpc-tomcat`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-tomcat) is the reference implementation is based on Tomcat 8.
+Currently, [`org.brutusin:rpc-tomcat`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-tomcat) is the reference implementation, based on Tomcat 8.
