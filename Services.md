@@ -71,3 +71,7 @@ Code | Meaning  | Description
 -32001|Application error|Error contemplated by the application logic. In case of a checked exception thrown by action method `execute(..)`
 -32002|HTTP invalid method|The request method is not allowed by target resource. In case of a GET request to an unsafe action.
 -32003|Connection error|Disconnected from the peer. To be used by client proxies, like the javascript API
+
+
+## JEE objects
+Actions can access JEE objects, (request, response, session, application) by using [`HttpActionContext.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpActionContext.java) or [`WebsocketActionContext.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/websocket/WebsocketActionContext.java) as appropriate.
