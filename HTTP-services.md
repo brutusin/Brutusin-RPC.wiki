@@ -136,6 +136,3 @@ with `Cache-Control` values obtained from the execution `CacheInfo`, and `etag` 
 > An origin server might wish to use a relatively new HTTP cache control feature, such as the "private" directive, on a network including older caches that do not understand that feature. The origin server will need to combine the new feature with an Expires field whose value is less than or equal to the Date value. This will prevent older caches from improperly caching the response.
 
 See [rfc2616 sec14.9.3](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.9.3) for more details.
-
-## JEE objects
-HTTP actions can access JEE objects, (request, response, session, application) by using [`HttpActionContext.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpActionContext.java). 
