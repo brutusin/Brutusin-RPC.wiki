@@ -42,15 +42,14 @@ public class CheckoutAction extends UnsafeAction<Void, Void> {
 ```
 
 ##Idempotence
-Action idempotence is specified by the method [`HttpAction.isIdempotent()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpAction.java).
-
 An idempotent action is an action that can be executed many times without different outcomes.
+
+Action idempotence is specified by the method [`HttpAction.isIdempotent()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpAction.java).
 
 Action idempotence determines the HTTP methods allowed in the request and is important in building a fault-tolerant API, since gives freedom to intermediary agents in the client-to-server communication, to retry such idempotent requests in case of a communication failure.
 
-By definition `SafeAction.isIdempotent()` always returns `true`
-
-By default `UnSafeAction.isIdempotent()` returns `false`, and this can be overridden in action implementation.
+- By definition `SafeAction.isIdempotent()` always returns `true`
+- By default `UnSafeAction.isIdempotent()` returns `false`, and this can be overridden in action implementation.
 
 ## Streaming
 Services can accept/return binary (non-JSON) payloads. This is possible due to the [binary attachments](https://github.com/brutusin/json#streaming-api) support of JSON SPI.
