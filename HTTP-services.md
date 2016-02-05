@@ -99,8 +99,8 @@ Depending on the JSON-RPC response payload, the following status codes are used 
 
 ##Content-Type header
 The following content types can be returned:
-- `application/json` for JSON payloads. 
-- For [Non-JSON payloads](#non-json-payloads): `StreamResult.getContentType()` is used.
+- For JSON payloads: `application/json`. 
+- For non-JSON payloads: `StreamResult.getContentType()` is used.
 
 ##Caching
 HTTP caching allows to:
