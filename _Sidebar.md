@@ -9,6 +9,7 @@
     * [Dynamic schemas](Services#dynamic-input-schemas)
   * [Registration](Services#service-registration)
   * [Error codes](Services#error-codes)
+* [HTTP services](HTTP-services)
 * [Messaging topics](Messaging-topics)
   * [Server code](Messaging-topics#server-code)
     * [Implementation](Messaging-topics#topic-implementation)
@@ -34,5 +35,4 @@
 * [Javascript API](Javascript-API)
 * Developer notes
   * Architecture
-  * HTTP notes
 * [Examples](Examples)
