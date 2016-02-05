@@ -137,5 +137,5 @@ with `Cache-Control` values obtained from the execution `CacheInfo`, and `etag` 
 
 See [rfc2616 sec14.9.3](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.9.3) for more details.
 
-## JEE Objects
+## JEE objects
 HTTP actions can access JEE objects, (request, response, session, application) by using [`HttpActionContext.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpActionContext.java). 
