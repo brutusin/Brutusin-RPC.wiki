@@ -15,7 +15,7 @@
   * [Streaming](HTTP-services#streaming)
   * [HTTP methods](HTTP-services#http-methods)
   * [HTTP parameters](HTTP-services#http-parameters)
-  * [Status codes](HTTP-services#status-code)
+  * [Status codes](HTTP-services#status-codes)
   * [Content-Type](HTTP-services#content-type-header)
   * [Caching](HTTP-services#caching)
   * [JEE objects](HTTP-services#jee-objects)
