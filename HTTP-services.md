@@ -60,7 +60,7 @@ Services accepting binary payloads define inside their inputs, properties of typ
 The HTTP request in this case has to be a multipart `POST` with a part (file upload) per stream. Input JSON data in the request must have a unique (string) value per stream matching the field name of the corresponding part. Parts corresponding to form fields must be present in the request body before file parts.
 
 >**Implementation note:**
->Given that the number of file parts is known in advance (can be inferred from the input data and schema), the framework only needs to save to disk (see `upload-folder` [init param](#servlets-init-params)) the first files, being able to pass the last part stream directly to the action (if the action returns a binary payload all file parts are serialized, since duplex communication is not allowed in HTTP, and response writing must be started after finishing request reading). This way, last file part is recommended to be the largest one.
+>Given that the number of file parts is known in advance (can be inferred from the input data and schema), the framework only needs to save to disk (see [`upload-folder`](#Configuration#environment-variables) environment variable) the first files, being able to pass the last part stream directly to the action (if the action returns a binary payload all file parts are serialized, since duplex communication is not allowed in HTTP, and response writing must be started after finishing request reading). This way, last file part is recommended to be the largest one.
 
 Request creation is simplified by the usage of the provided [Javascript API](Javascript API).
 
