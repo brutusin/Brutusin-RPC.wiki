@@ -1,8 +1,11 @@
-jar or war archertypes
+Brutusin-RPC applications can be packaged as `jar` or `war` artifacts. There are maven [archetypes](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-archetypes) available for each one.
+
 ## External web container
-War can be deployed to a Servlet 3.0, Websocket 1.1 compliant JEE web container
+War can be deployed to a Servlet 3.0, Websocket 1.1 compliant JEE web container.
+
 ## Embedded runtimes
-Runtime dependency of a server provider allows direct testing and execution. All configuration is done via system properties. Ideal scenario for scaling in cloud providers like heroku.
+Both type of packaging accepts a runtime maven dependency of a server provider that allows direct testing and execution. The default is [`rpc-tomcat`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-tomcat) but others can be implemented. All configuration is done via system properties. Ideal scenario for scaling applications in cloud providers like heroku.
+
 ## Building an uber jar
 Sometimes you might need and uber (AKA "shaded" or "fat") jar. Just add the following plugin execution to the `pom.xml` of the project jar:
 
