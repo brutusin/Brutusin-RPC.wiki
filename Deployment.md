@@ -1,0 +1,35 @@
+jar or war archertypes
+## External web container
+War can be deployed to a Servlet 3.0, Websocket 1.1 compliant JEE web container
+## Embedded runtimes
+Runtime dependency of a server provider allows direct testing and execution. All configuration is done via system properties. Ideal scenario for scaling in cloud providers like heroku.
+## Building an uber jar
+Sometimes you might need and uber (AKA "shaded" or "fat") jar. Just add the following plugin execution to the `pom.xml` of the project jar:
+
+```xml
+  <build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-shade-plugin</artifactId>
+            <version>2.4.3</version>
+            <executions>
+                <execution>
+                    <phase>package</phase>
+                    <goals>
+                        <goal>shade</goal>
+                    </goals>
+                    <configuration>
+                        <transformers>
+                            <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
+                            <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                                <mainClass>org.brutusin.rpc.Main</mainClass>
+                            </transformer>
+                        </transformers>
+                    </configuration>
+                </execution>
+            </executions>
+        </plugin>
+    </plugins>
+</build>
+```
