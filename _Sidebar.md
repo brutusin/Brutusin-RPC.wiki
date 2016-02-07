@@ -37,10 +37,10 @@
   * [Functional testing](Builtin-components#functional-testing-module)
   * [Embedded server runtime](Builtin-components#embedded-server-runtime)
 * [Configuration](Configuration)
-* Deployment
-  * External web container
-  * Embedded runtimes
-  * Generating an uber-jar
+* [Deployment](Deployment)
+  * [External web container](Deployment#external-web-container)
+  * [Embedded runtimes](Deployment#embedded-runtimes)
+  * [Generating an uber-jar](Deployment#building-an-uber-jar)
 * [Javascript API](Javascript-API)
 * Developer notes
   * Architecture
