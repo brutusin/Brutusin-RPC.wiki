@@ -42,7 +42,7 @@ public class CheckoutAction extends UnsafeAction<Void, Void> {
 ```
 
 ##Idempotence
-An idempotent action is an action that can be executed many times without different outcomes.
+An idempotent action is an action that can be executed many times with the same outcome.
 
 Action idempotence is specified by the method [`HttpAction.isIdempotent()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpAction.java).
 
