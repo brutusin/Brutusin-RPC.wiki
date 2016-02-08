@@ -20,6 +20,6 @@ https://tomcat.apache.org/tomcat-8.0-doc/config/systemprops.html
 ## Environment viewer service
 If the environment property `org.brutusin.rpc.include-env-service` is not set to `false` the framework will deploy a service with id `rpc.http.environment` that shows the actual value of the environment variables for that deployment.
 
-![Env srv](https://raw.githubusercontent.com/brutusin/rpc/master/doc/img/env-srv.png)
+>Note: Click [here](http://demo.rpc.brutusin.org/rpc/repo/#http-services/rpc.http.environment) to see a live example
 
  
