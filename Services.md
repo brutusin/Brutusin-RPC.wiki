@@ -55,7 +55,7 @@ Services are registered by declaring Spring beans with:
 - `id`: Service id.
 - `class`: Service action class.
  
-See [component registration](https://github.com/brutusin/rpc/wiki/Spring#component-registration) section for more details.
+See [component registration](Spring#component-registration) section for more details.
 
 ## Error codes
 Services can return any of the following [JSON-RPC 2.0](http://www.jsonrpc.org/specification#error_object)-compliant errors:
