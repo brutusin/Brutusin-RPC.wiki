@@ -10,7 +10,7 @@ The following concepts are used throughout the rest of the documentation, and mu
 * **Service**: A service is an exposed action instance (published by the framework), bound (also "mapped") to a unique identifier `id`; 
 
 ### Base classes
-Business is coded in custom classes extending the following framework base classes, and using [JSON serializable classes](https://github.com/brutusin/json) as actual type arguments for the input/output type parameters (`<I,O>`). 
+Business is coded in action classes extending the following framework base classes, and using [JSON serializable classes](https://github.com/brutusin/json) as actual type arguments for the input/output type parameters (`<I,O>`). 
 - HTTP:
   - [`SafeAction<I,O>`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/SafeAction.java)
   - [`UnsafeAction<I,O>`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/UnsafeAction.java)
