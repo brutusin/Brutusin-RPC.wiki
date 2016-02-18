@@ -6,7 +6,7 @@ All configuration is done via OS environment variables:
 |--------------------|------------|--------------|
 |`PORT`                |Embedded server HTTP port|`8080`|
 |`org.brutusin.rpc.server-uri-encoding`| URI encoding for non-embedded environments | `ISO-8859-1`
-|`org.brutusin.rpc.cors-host`|Value for `Allow-Control-Allow-Origin` HTTP response header||
+|`org.brutusin.rpc.cors-host`|Used for informing `Allow-Control-Allow-Origin` HTTP response header and for validating Websocket handshake origin server-side||
 |`org.brutusin.rpc.http-path`|URL root path for HTTP and websocket endpoints|`"/rpc"`|
 |`org.brutusin.rpc.include-builtin-services`|Deploy builtin services|`true`|
 |`org.brutusin.rpc.include-env-service`|Deploy service showing environment variables values|`true`|
