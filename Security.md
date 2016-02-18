@@ -12,7 +12,7 @@ The framework uses JSR-356 Websockets, with a custom implementation to integrate
 - Websocket enpoint is deployed behind spring `springSecurityFilterChain`
 - In order to avoid CSRF attacks the following origin verification algorithm is performed (see [`WebsocketEndpointConfigurator`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-impl/src/main/java/org/brutusin/rpc/websocket/WebsocketEndpointConfigurator.java)): 
   1. If the handshake request doesn't have an `Origin` header skip validation
-  2. If a [`accessControlOriginHost`](https://github.com/brutusin/Brutusin-RPC/wiki/Configuration#environment-variables) environment variable has been configured, verify `Origin` header matches this value
+  2. If a [`org.brutusin.rpc.cors-host`](https://github.com/brutusin/Brutusin-RPC/wiki/Configuration#environment-variables) environment variable has been configured, verify `Origin` header matches this value
   3. Else (default case): Verify `Origin` and `Host` header values match
 
 ## Example
