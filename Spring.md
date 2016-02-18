@@ -1,4 +1,4 @@
-`org.brutusin.rpc` uses [Spring Framework](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html) to locate and instantiate application components. 
+Brutusin-RPC uses [Spring Framework](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html) to locate and instantiate application components. It also is specially suited for integrating with Spring Security, as explained [here](Security).
 
 At startup a http-aware application context is created, loading the component definitions from the resource `brutusin-rpc.xml` (to be created by applications).
 > This resource is loaded via `getClassLoader().getResources("brutusin-rpc.xml")` so, a typical project creates it in the following path: `src/main/resources/brutusin-rpc.xml`
