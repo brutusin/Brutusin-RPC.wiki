@@ -7,7 +7,7 @@ The framework uses JSR-356 Websockets, with a custom implementation to integrate
   1. If the handshake request doesn't have an `Origin` header skip validation
   2. If a `accessControlOriginHost` environment variable has been configured, verify `Origin` header matches this value
   3. Else (default case): Verify `Origin` and `Host` header values match
-- Access `getPrincipal()` `isUserInRole(String roleName)` from `WebsocketActionSupport.getInstance()`
+- Access `getPrincipal()` and `isUserInRole(String roleName)` from `WebsocketActionSupport.getInstance()`
 
 ## Example
 See [`rpc-demo-security-jar`](https://github.com/brutusin/Brutusin-RPC/tree/master/rpc-demos/rpc-demo-security-jar) demo project
