@@ -9,7 +9,7 @@ Programmatic security via `getPrincipal()` and `isUserInRole(String roleName)` o
 Non-authorized action executions must throw a `java.lang.SecurityException`.
 
 ## Spring CSRF tokens
-Add the following [Spring CSRF](https://docs.spring.io/spring-security/site/docs/current/reference/html/csrf.html) meta tags to your client pages using the [Javascript API]([Javascript-API):
+Add the following [Spring CSRF](https://docs.spring.io/spring-security/site/docs/current/reference/html/csrf.html) meta tags to your client pages using the [Javascript API](Javascript-API):
 ```html
 <meta name="_csrf" content="${_csrf.token}"/>
 <meta name="_csrf.parameterName" content="${_csrf.parameterName}"/>
