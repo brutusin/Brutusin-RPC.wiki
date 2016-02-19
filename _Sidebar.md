@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="https://github.com/brutusin/Brutusin-RPC/wiki/img/brutusin-logo_small.png" alt="Brutusin-RPC shiny logo">
+</p>
+
 * [Home](Home)
 * [Getting started](Getting-started)
 * [Services](Services)
