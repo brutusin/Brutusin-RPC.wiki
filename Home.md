@@ -1,7 +1,4 @@
 # Brutusin-RPC
-<p align="center">
-    <img src="https://github.com/brutusin/Brutusin-RPC/wiki/img/brutusin-logo_small.png" alt="Brutusin-RPC shiny logo">
-</p>
 
 Brutusin-RPC is an open-source Java EE microframework for developing server-side components (services and messaging topics) for single-page applications ([SPA](https://en.wikipedia.org/wiki/Single-page_application)) with minimal effort. 
 
