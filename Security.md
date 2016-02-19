@@ -2,10 +2,20 @@ Brutusin-RPC seamless integrates with [Spring security](http://projects.spring.i
 
 ## Configuration
 Configuration can be performed according to the [*AbstractSecurityWebApplicationInitializer without Existing Spring*](http://docs.spring.io/spring-security/site/docs/4.0.3.RELEASE/reference/htmlsingle/#abstractsecuritywebapplicationinitializer-without-existing-spring) topic.
+
 ## Usage
 Programmatic security via `getPrincipal()` and `isUserInRole(String roleName)` obtained `HttpActionSupport.getInstance()` and `WebsocketActionSupport.getInstance()`, as corresponding.
 
 Non-authorized action executions must throw a `java.lang.SecurityException`.
+
+## Spring CSRF tokens
+Add the following [Spring CSRF](https://docs.spring.io/spring-security/site/docs/current/reference/html/csrf.html) meta tags to your client pages using the [Javascript API]([Javascript-API):
+```html
+<meta name="_csrf" content="${_csrf.token}"/>
+<meta name="_csrf.parameterName" content="${_csrf.parameterName}"/>
+<meta name="_csrf_header" content="${_csrf.headerName}"/>
+```
+The Javascript API will make use of them as needed.
 
 ## Websockets
 The framework uses JSR-356 Websockets, with a custom implementation to integrate with Spring security with the following characteristics:
