@@ -12,7 +12,6 @@ Non-authorized action executions must throw a `java.lang.SecurityException`.
 Add the following [Spring CSRF](https://docs.spring.io/spring-security/site/docs/current/reference/html/csrf.html) meta tags to your client pages using the [Javascript API](Javascript-API):
 ```html
 <meta name="_csrf" content="${_csrf.token}"/>
-<meta name="_csrf.parameterName" content="${_csrf.parameterName}"/>
 <meta name="_csrf_header" content="${_csrf.headerName}"/>
 ```
 The Javascript API will make use of them as needed.
