@@ -13,7 +13,7 @@
     * [Dynamic schemas](Services#dynamic-input-schemas)
   * [Registration](Services#service-registration)
   * [Error codes](Services#error-codes)
-  * [JEE objects](HTTP-services#jee-objects)
+  * [JEE objects](Services#jee-objects)
 * [HTTP services](HTTP-services)
   * [Safety](HTTP-services#safety)
   * [Idempotence](HTTP-services#idempotence)
