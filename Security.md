@@ -17,7 +17,7 @@ Add the following [Spring CSRF](https://docs.spring.io/spring-security/site/docs
 The Javascript API will make use of them as needed.
 
 ## Websockets
-The framework uses JSR-356 Websockets, with a custom implementation to integrate with Spring security with the following characteristics:
+The framework uses JSR-356 Websockets, with a custom integration with Spring security with the following characteristics:
 - Websocket enpoint is deployed behind spring `springSecurityFilterChain`
 - In order to avoid CSRF attacks the following origin verification algorithm is performed (see [`WebsocketEndpointConfigurator`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-impl/src/main/java/org/brutusin/rpc/websocket/WebsocketEndpointConfigurator.java)): 
   1. If the handshake request doesn't have an `Origin` header skip validation
