@@ -22,15 +22,9 @@ Executes a HTTP service via asynchronous AJAX.
 |---------------------|-----------------------|------------------------------|
 |`ajaxParam.service`  |`string`               |HTTP service id to execute    |
 |`ajaxParam.input`    |`object`               |HTTP service input object     |
-|`ajaxParam.files`    |`object`               |Associative array. An entry for each property inside `input` corresponding to a `string` property with schema `format` equal to `inputstram`. As value a [`FileList`](https://developer.mozilla.org/en/docs/Web/API/FileList) object with one file (the rest are ignored). This API automatically sorts the file parts according to an ascending file length|
+|`ajaxParam.files`    |`object`               |Associative array. An entry for each property inside `input` corresponding to a `string` property with schema `format` equal to `inputstram`. The key must much the value of the corresponding input property, and the value is the [`File`](https://developer.mozilla.org/en/docs/Web/API/File) object. This API automatically sorts the file parts according to an ascending file length|
 |`ajaxParam.load`     |`function(rpcResponse)`|Response callback|
 |`ajaxParam.progress` | `function(evt)`       |Progress callback, being ´evt´ of type [`ProgressEvent`](https://developer.mozilla.org/en-US/docs/Web/API/ProgressEvent)|
-
-
-### `http.submit(submitParam)`
-Executes a HTTP service via HTML form submission. 
-
-Performs synchronous form submission, that probably (unless response has an attachment disposition) leads to a document reload. `submitParam` has the same properties as `ajaxParam` except `load` and `progress`.
 
 
 ## Websocket API
