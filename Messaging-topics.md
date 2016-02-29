@@ -12,7 +12,7 @@ These are the principal methods to consider when implementing a topic:
 
 - `public abstract Set<WritableSession> getSubscribers(F filter)`. This is the only method required to be implemented. Returns the subset of subscribers that satisfy the filtering criteria.
 - `public final Set<WritableSession> getSubscribers()` Returns the whole collection of active topic subscribers.
-- `protected void beforeSubscribe/beforeSubscribe(WritableSession session)` These two methods are auxiliary methods that subclasses can implement to keep track by themselves of the actual subscribers of the topic, and create data structures better suited for a efficient topic filtering than iterating over the whole collection of subscribers.
+- `protected void beforeSubscribe/afterUnsubscribe(WritableSession session)` These two methods are auxiliary methods that subclasses can implement to keep track by themselves of the actual subscribers of the topic, and create data structures better suited for a efficient topic filtering than iterating over the whole collection of subscribers.
 
 ###Topic registration
 
