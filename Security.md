@@ -4,7 +4,7 @@ Brutusin-RPC seamless integrates with [Spring security](http://projects.spring.i
 Configuration can be performed according to the [*AbstractSecurityWebApplicationInitializer without Existing Spring*](http://docs.spring.io/spring-security/site/docs/4.0.3.RELEASE/reference/htmlsingle/#abstractsecuritywebapplicationinitializer-without-existing-spring) topic.
 
 ## Usage
-Programmatic security via `getPrincipal()` and `isUserInRole(String roleName)` obtained `HttpActionSupport.getInstance()` and `WebsocketActionSupport.getInstance()`, as corresponding.
+Programmatic security via `getPrincipal()` and `isUserInRole(String roleName)` obtained from [`RpcActionSupport.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/RpcActionSupport.java).
 
 Non-authorized action executions must throw a `java.lang.SecurityException`.
 
