@@ -1,4 +1,8 @@
-Brutusin-RPC offers a Javascript-API that facilitates client-side integration:
+Brutusin-RPC offers a Javascript-API that facilitates client-side integration. 
+Features:
+- Avoids specifying HTTP method.
+- Sends keepalives to maintain HttpSession and Websocket connections open
+- Handles connection errors
 
 ## Usage:
 Include in the `header` section of the JSP rendering the client-side HTML:
