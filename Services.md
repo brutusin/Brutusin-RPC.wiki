@@ -74,4 +74,4 @@ Code | Meaning  | Description
 
 
 ## JEE objects
-Actions can access JEE objects, (request, response, session, application) by using [`HttpActionContext.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpActionContext.java) or [`WebsocketActionContext.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/websocket/WebsocketActionContext.java) as appropriate.
+Actions can access JEE objects, (request, response, session, application) by using [`RpcActionSupport.getInstance()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/RpcActionSupport.java).
