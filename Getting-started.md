@@ -3,7 +3,7 @@ This guide walks you through the process of creating a "hello world" JSON-RPC sa
 In particular you are going to create a service that greets many people at the same time, that is, it receives an array of people: `Person[]`, and returns an array of greetings: `Greeting[]`. 
 
 >Requisites:
-* JDK 1.8 or later
+* JDK 1.7 or later
 * Maven 3.0+
 
 ## Creating the project
