@@ -70,7 +70,7 @@ Code | Meaning  | Description
 -32000|Security error| In case of a `SecurityException` thrown by action method `execute(..)`
 -32001|Application error|Error contemplated by the application logic. In case of a checked exception thrown by action method `execute(..)`
 -32002|HTTP invalid method|The request method is not allowed by target resource. In case of a GET request to an unsafe action.
--32003|Connection error|Disconnected from the peer. To be used by client proxies, like the javascript API
+-32003|Connection error|Disconnected from the peer. To be used by client proxies, like the Javascript API
 
 
 ## JEE objects
