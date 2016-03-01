@@ -21,13 +21,15 @@ and the following project structure will be created:
 .
 |-- brutusin-rpc-demo
 |   |-- src/main
-|   |   |-- java/test
 |   |   |-- webapp
 |   |   |   |-- index.jsp
 |   |   |   |-- WEB-INF
 |   |   |   |   |-- web.xml
 |   |   |-- resources
 |   |   |   |-- brutusin-rpc.xml
+|   |   |-- java/test/brutusin_rpc_demo/security
+|   |   |   |-- SecurityConfig.java
+|   |   |   |-- SecurityInitializer.java
 |   |-- pom.xml
 ```
 then set the created project folder as working directory:
