@@ -51,6 +51,6 @@ Example:
 </beans>
 ```
 
-The framework will automatically find them and will use their bean id property as identifier for the component.
+The framework automatically finds them and uses their bean id property as identifier for the component.
 
 Notice that the same action class can be used by different services, an dependency injection can be used.
