@@ -6,6 +6,7 @@ Main features:
 - Handles connection errors
 - Includes Spring security CRSF headers obtained from HTML meta tags
 - Eases and optimizes file uploads.
+- Offers high level topic (un)subscription.
 
 ## Usage:
 Include in the `header` section of the JSP rendering the client-side HTML:
