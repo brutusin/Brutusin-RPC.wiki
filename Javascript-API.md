@@ -4,7 +4,8 @@ Main features:
 - Avoids specifying HTTP method.
 - Sends keepalives to maintain HttpSession and Websocket connections open
 - Handles connection errors
-- Includes Sprng security CRSF headers obtained from HTML meta tags
+- Includes Spring security CRSF headers obtained from HTML meta tags
+- Eases and optimizes file uploads.
 
 ## Usage:
 Include in the `header` section of the JSP rendering the client-side HTML:
