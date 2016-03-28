@@ -36,6 +36,7 @@
 * [Documenting](Documentation)
   * [Components](Documentation#components)
   * [Messages](Documentation#messages)
+* [Referencing source code](Referencing-source-code)
 * [Builtin components](Builtin-components)
   * [Services](Builtin-components#services)
   * [Functional testing](Builtin-components#functional-testing-module)
