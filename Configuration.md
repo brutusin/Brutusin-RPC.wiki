@@ -13,6 +13,7 @@ All configuration is done via OS environment variables:
 |`BRUTUSIN_RPC_UPLOAD_FOLDER`|Temp folder for uploads||
 |`BRUTUSIN_RPC_UPLOAD_MAX_FILE_SIZE`|Upload file max bytes|`Long.MAX_VALUE`|
 |`BRUTUSIN_RPC_UPLOAD_MAX_REQUEST_SIZE`|HTTP multipart request max bytes|`Long.MAX_VALUE`|
+|`BRUTUSIN_RPC_LINK_SOURCE`|Include reference to source repository|`false`|
 
 ## Tomcat environment variables
 https://tomcat.apache.org/tomcat-8.0-doc/config/systemprops.html
