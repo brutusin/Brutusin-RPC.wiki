@@ -47,6 +47,7 @@
   * [Embedded runtimes](Deployment#embedded-runtimes)
   * [Generating an uber-jar](Deployment#building-an-uber-jar)
 * [Javascript API](Javascript-API)
+* [Javas API](Java-API)
 * [Security](Security)
 * Developer notes
   * Architecture
