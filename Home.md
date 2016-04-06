@@ -1,6 +1,6 @@
 # Brutusin-RPC
 
-Brutusin-RPC is an open-source Java EE microframework for developing self-describing server-side components (services and messaging topics) for single-page applications ([SPA](https://en.wikipedia.org/wiki/Single-page_application)) with minimal effort. 
+Brutusin-RPC is an open-source Java framework for creating self-describing JSON-RPC microservices and single-page applications ([SPA](https://en.wikipedia.org/wiki/Single-page_application)) with minimal effort.
 
 ## Components
 - JSON-RPC services (over HTTP or websockets)
