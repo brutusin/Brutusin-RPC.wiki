@@ -59,11 +59,12 @@ The framework also, transparently handles and takes advantage of other HTTP feat
 - In standalone mode, logs are written to the standard streams.
 
 ## Why JSON-RPC and not REST?
-REST is often compared with RPC, but the truth is they are not comparable entities. REST is very concrete (an architectural style bound to the HTTP protocol) whereas RPC is a generic abstract protocol whose only contract is to perform remote method invocations. 
+REST is often compared with RPC, but the truth is they are not comparable entities. In the most common meaning REST is a concrete architectural style bound to the HTTP protocol, whereas RPC is a generic abstract protocol whose only contract is to perform remote method invocations. 
 
-This framework uses [JSON-RPC](http://www.jsonrpc.org/specification) over two different transports: HTTP and websockets. The first of them fully exploits the HTTP specific semantics for caching, safety, idempotence, cache validation, and the second is targeted at scenarios demanding high frequency calls.
+This framework uses [JSON-RPC](http://www.jsonrpc.org/specification) over two different transports: HTTP and websockets. 
+The first of them fully exploits the HTTP specific semantics for caching, safety, idempotence, cache validation, and the second is targeted at scenarios demanding high frequency calls.
 
-On the other hand, and the big win over other REST solutions is that, making (transparent) use of [JSON Schema](http://json-schema.org/latest/json-schema-core.html), the framework provides builtin services that describe other's input and output messages, letting an arbitrary complexity in the message structure without compromising usability and allowing client automatization.
+The big advantage of this framework over REST-based solutions is that, making (transparent) use of [JSON Schema](http://json-schema.org/latest/json-schema-core.html), the framework provides builtin services that describe other's input and output messages, letting an arbitrary complexity in the message structure without compromising usability and allowing client automatization.
 
 ## Live demo
 http://demo.rpc.brutusin.org
