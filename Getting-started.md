@@ -21,12 +21,12 @@ and the following project structure will be created:
 .
 |-- brutusin-rpc-demo
 |   |-- src/main
-|   |   |-- webapp
-|   |   |   |-- index.jsp
-|   |   |   |-- WEB-INF
-|   |   |   |   |-- web.xml
 |   |   |-- resources
+|   |   |   |-- brutusin-rpc.md
+|   |   |   |-- brutusin-rpc.version
 |   |   |   |-- brutusin-rpc.xml
+|   |   |   |-- META-INF/resources
+|   |   |   |   |-- index.jsp
 |   |   |-- java/test/brutusin_rpc_demo/security
 |   |   |   |-- SecurityConfig.java
 |   |   |   |-- SecurityInitializer.java
