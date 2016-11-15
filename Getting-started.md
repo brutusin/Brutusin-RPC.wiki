@@ -40,13 +40,11 @@ cd brutusin-rpc-demo
 ## Input and output message classes
 Create the input class `test.Person` in the following location:
 ```
-src/main/java/test/Person.java
+src/main/java/test/brutusin_rpc_demo/Person.java
 ```
 Input class:
 ```java
-package test;
-
-import org.brutusin.json.annotations.JsonProperty;
+package test.brutusin_rpc_demo;
 
 public class Person {
 
@@ -73,12 +71,12 @@ public class Person {
 
 Now create the output class `test.Greeting ` in the following location:
 ```
-src/main/java/test/Greeting.java
+src/main/java/test/brutusin_rpc_demo/Greeting.java
 ```
 
 Output class:
 ```java
-package test;
+package test.brutusin_rpc_demo;
 
 public class Greeting {
 
@@ -96,12 +94,12 @@ public class Greeting {
 ## Action implementation
 Actions define the behavior of the service, since we are interested in a HTTP safe service, the respective framework base action (`SafeAction`) has to be extended.
 
-Create the action class `test.HelloWorldAction ` in the following location:
+Create the action class `test.brutusin_rpc_demo.HelloWorldAction` in the following location:
 ```
-./src/main/java/test/HelloWorldAction.java
+./src/main/java/test/brutusin_rpc_demo/HelloWorldAction.java
 ```
 ```java
-package test;
+package test.brutusin_rpc_demo;
 
 import org.brutusin.rpc.Server;
 import org.brutusin.rpc.http.Cacheable;
@@ -155,7 +153,7 @@ mvn clean package
 Run the previous executable class, and then, the default browser will open the functional testing module pointing at the newly created service. 
 
 ```properties
-mvn exec:java -Dexec.mainClass=test.HelloWorldAction
+mvn exec:java -Dexec.mainClass=test.brutusin_rpc_demo.HelloWorldAction
 ```
 
 Now you can execute the service twice:
@@ -179,7 +177,7 @@ Register the service in the file `src/main/resources/brutusin-rpc.xml` ([Spring]
        xsi:schemaLocation="http://www.springframework.org/schema/beans 
 	   					   http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-     <bean id="http.hello" class="test.HelloWorldAction"/>
+     <bean id="http.hello" class="test.brutusin_rpc_demo.HelloWorldAction"/>
 </beans>
 ```
 
@@ -192,9 +190,13 @@ Finally, after building the project you can run the application using maven
 mvn exec:java -Dexec.mainClass=org.brutusin.rpc.Main
 ```
 
-or deploy the war file generated in `target` into a web container supporting Servlet 3.0 and Websocket 1.1.
+or running the shaded jar
 
-Now, the browser will be open rendering the page at `src/main/webapp/index.jsp`:
+```sh
+java -jar target/brutusin-rpc-demo-1.0.0-SNAPSHOT-executable.jar
+```
+
+Now, the browser will be open rendering the page at `src/main/resources/META-INF/resources/index.jsp`:
 
 [[img/getting-started/index.jsp.png]].
 
