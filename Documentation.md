@@ -1,4 +1,7 @@
-Components and messages can be documented using [Markdown](https://daringfireball.net/projects/markdown/). These descriptions make components more maintainable and usable, being accessible through the descriptive builtin services and visible in the functional testing module.
+Microservices, components and messages can be documented using [Markdown](https://daringfireball.net/projects/markdown/). These descriptions make components more maintainable and usable, being accessible through the descriptive builtin services and visible in the functional testing module.
+
+# Global API description
+Each microservice can be documented via a `brutusin-rpc.md` file to be loaded by the classloader in the root namespace.
 
 # Components
 Actions and topics can be documented by different means:
