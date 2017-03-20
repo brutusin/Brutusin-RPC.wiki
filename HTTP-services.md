@@ -1,4 +1,4 @@
-##Safety
+## Safety
 Business is coded in action classes extending either from [`SafeAction`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/SafeAction.java), or [`UnsafeAction`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/UnsafeAction.java), and using POJOs to define input/output parameters. 
 
 According to [rfc7231](http://www.rfc-editor.org/rfc/rfc7231.txt) section 4.2.1:
@@ -41,7 +41,7 @@ public class CheckoutAction extends UnsafeAction<Void, Void> {
 }
 ```
 
-##Idempotence
+## Idempotence
 An idempotent action is an action that can be executed many times with the same outcome.
 
 Action idempotence is specified by the method [`HttpAction.isIdempotent()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/HttpAction.java).
@@ -79,13 +79,13 @@ Actions can return arbitrary (non-JSON) payloads to the client if their output c
 **Non-idempotent**|                       |**`POST*`**     
 (\*) *recommended method*
 
-##HTTP parameters
+## HTTP parameters
 
 Parameter    | Description
 ------------ | -------------
 **`jsonrpc`**     | JSON-RPC 2.0 [request object](http://www.jsonrpc.org/specification#request_object)
 
-##Status codes
+## Status codes
 Depending on the JSON-RPC response payload, the following status codes are used in the HTTP response:
 
 [HTTP response status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes)| Case
@@ -97,12 +97,12 @@ Depending on the JSON-RPC response payload, the following status codes are used 
 405 | if `error.code` equals `-32002`)
 500 | any other error
 
-##Content-Type header
+## Content-Type header
 The following content types can be returned:
 - For JSON payloads: `application/json`. 
 - For non-JSON payloads: `StreamResult.getContentType()` is used.
 
-##Caching
+## Caching
 HTTP caching allows to:
 
 1. Reduce incoming request by allowing client caches to serve cached responses during a specific period ot time.
@@ -113,7 +113,7 @@ The framework automatically handles HTTP caching depending on these factors:
 * [`Cacheable.getCachingInfo()`](https://github.com/brutusin/Brutusin-RPC/blob/master/rpc-api/src/main/java/org/brutusin/rpc/http/CachingInfo.java) value returned by `SafeAction.execute()`
 * Conditional request header `If-None-Match` present.
 
-###Algorithm:
+### Algorithm:
 
 * If an error occurred (except `-32000`) or execution `CachingInfo` is `null` or action is unsafe, then the response is considered not cacheable and the following HTTP headers are returned:
 ```
