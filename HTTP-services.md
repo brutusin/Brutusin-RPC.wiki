@@ -72,13 +72,11 @@ Actions can return arbitrary (non-JSON) payloads to the client if their output c
 >Click [here](http://demo.rpc.brutusin.org/rpc/repo/#http-services/logo) to see a live example a service supporting binary downloading.
 
 ## HTTP methods
-bdfgf
 
-                  |SafeAction              |UnSafeAction
-------------------|------------------------|---------------
-**Idempotent**    | **GET**,POST,PUT       |POST,**PUT**
-**Non-idempotent**|                        |**POST**
-
+                   | SafeAction               | UnSafeAction
+------------------ | ------------------------ | ---------------
+**Idempotent**     | **GET**,POST,PUT         | POST,**PUT**
+**Non-idempotent** |                          | **POST**
 
 
 (\*) *recommended method*
