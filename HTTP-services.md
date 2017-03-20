@@ -73,10 +73,10 @@ Actions can return arbitrary (non-JSON) payloads to the client if their output c
 
 ## HTTP methods
 
-Type               | SafeAction               | UnSafeAction
------------------- | ------------------------ | ---------------
-**Idempotent**     | **GET**, POST, PUT       | POST, **PUT**
-**Non-idempotent** |                          | **POST**
+Type               | **SafeAction**            | **UnSafeAction**
+------------------ | ------------------------  | ---------------
+**Idempotent**     | **`GET*`**, `POST`, `PUT` | `POST`, **`PUT*`**
+**Non-idempotent** |                           | **`POST*`**
 
 
 (\*) *recommended method*
