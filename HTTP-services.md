@@ -73,18 +73,18 @@ Actions can return arbitrary (non-JSON) payloads to the client if their output c
 
 ## HTTP methods
 
-                  |**`SafeAction`**       |**`UnSafeAction`**
-------------------|-----------------------|---------------
+         l         |**`SafeAction`**        |**`UnSafeAction`**
+------------------|------------------------|---------------
 **Idempotent**    | **`GET*`**,`POST`,`PUT`|`POST`,**`PUT*`**   
-**Non-idempotent**|                       |**`POST*`**     
+**Non-idempotent**|                        |**`POST*`**     
 
 (\*) *recommended method*
 
 ## HTTP parameters
 
-Parameter    | Description
------------- | -------------
-**`jsonrpc`**     | JSON-RPC 2.0 [request object](http://www.jsonrpc.org/specification#request_object)
+Parameter      | Description
+-------------- | -------------
+**`jsonrpc`**  | JSON-RPC 2.0 [request object](http://www.jsonrpc.org/specification#request_object)
 
 ## Status codes
 Depending on the JSON-RPC response payload, the following status codes are used in the HTTP response:
